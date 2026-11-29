@@ -34,10 +34,10 @@ COPY --from=builder /build/webapp .
 COPY templates/ templates/
 
 # Set the port environment variable
-ENV PORT=80
+ENV PORT=8080
 
-# Expose port 80
-EXPOSE 80
+# Expose port 8080
+EXPOSE 8080
 
 # Run the application
 CMD ["./webapp"]
